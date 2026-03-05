@@ -1,7 +1,7 @@
 {
 	"name": "@roastery/seedbed",
 	"description": "Shared utilities, use cases, DTOs, and domain abstractions for the Roastery CMS ecosystem.",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"type": "module",
 	"author": {
 		"name": "Alan Reis",
@@ -57,7 +57,7 @@
 		"@types/bun": "latest",
 		"tsup": "^8.5.1",
 		"@roastery/terroir": "^0.0.7",
-		"@roastery/beans": "^0.0.1"
+		"@roastery/beans": "^0.0.2"
 	},
 	"dependencies": {}
 }
