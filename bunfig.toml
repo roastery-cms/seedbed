@@ -1,6 +1,7 @@
 [test]
 smol = true
 root = "src"
+preload = ["./test/replace-node-env.ts"]
 serial = true
 paths = ["./src"]
 coveragePathIgnorePatterns = [

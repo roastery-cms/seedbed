@@ -1,7 +1,7 @@
 {
-	"name": "@roastery/seedbed",
+	"name": "@roastery/pantry",
 	"description": "Shared utilities, use cases, DTOs, and domain abstractions for the Roastery CMS ecosystem.",
-	"version": "0.0.2",
+	"version": "0.1.0",
 	"type": "module",
 	"author": {
 		"name": "Alan Reis",
@@ -55,9 +55,11 @@
 	"peerDependencies": {
 		"typescript": "^5",
 		"@types/bun": "latest",
-		"tsup": "^8.5.1",
-		"@roastery/terroir": "^0.0.7",
-		"@roastery/beans": "^0.0.2"
+		"tsup": "^8.5.1"
 	},
-	"dependencies": {}
+	"dependencies": {
+		"@roastery/barista": "^0.1.0",
+		"@roastery/beans": "^0.1.2",
+		"@roastery/terroir": "^0.1.0"
+	}
 }

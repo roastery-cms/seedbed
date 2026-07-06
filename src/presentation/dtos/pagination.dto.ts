@@ -1,5 +1,13 @@
 import { t } from "@roastery/terroir";
 
+/**
+ * Schema describing pagination query parameters for listing resources.
+ *
+ * @remarks
+ * The `page` field is a 1-based page number with a minimum of 1.
+ *
+ * @defaultValue The `page` field defaults to 1.
+ */
 export const PaginationDTO = t.Object(
 	{
 		page: t.Number({

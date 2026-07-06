@@ -1,6 +1,13 @@
 import { SlugDTO, UuidDTO } from "@roastery/beans/collections/dtos";
 import { t } from "@roastery/terroir";
 
+/**
+ * Query-parameter schema that accepts a resource identifier as either a UUID or a slug.
+ *
+ * @remarks
+ * Use this DTO to validate route or query parameters where a resource may be
+ * addressed by either its UUID or its human-readable slug.
+ */
 export const IdOrSlugDTO = t.Object(
 	{
 		"id-or-slug": t.Union([UuidDTO, SlugDTO], {
