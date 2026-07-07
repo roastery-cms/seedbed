@@ -1,7 +1,7 @@
 {
 	"name": "@roastery/pantry",
 	"description": "Shared utilities, use cases, DTOs, and domain abstractions for the Roastery CMS ecosystem.",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"type": "module",
 	"author": {
 		"name": "Alan Reis",
@@ -58,7 +58,7 @@
 		"tsup": "^8.5.1"
 	},
 	"dependencies": {
-		"@roastery/barista": "^0.1.0",
+		"@roastery/barista": "^0.1.1",
 		"@roastery/beans": "^0.1.2",
 		"@roastery/terroir": "^0.1.0"
 	}

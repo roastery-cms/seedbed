@@ -5,7 +5,7 @@
     "": {
       "name": "seedbed",
       "dependencies": {
-        "@roastery/barista": "^0.1.0",
+        "@roastery/barista": "^0.1.1",
         "@roastery/beans": "^0.1.2",
         "@roastery/terroir": "^0.1.0",
       },
@@ -183,7 +183,7 @@
 
     "@roastery/aroma": ["@roastery/aroma@0.0.3", "", { "dependencies": { "@roastery/terroir": "^0.1.0" }, "peerDependencies": { "@opentelemetry/api": "^1", "@types/bun": "latest", "tsup": "^8.5.1", "typescript": "^5" }, "optionalPeers": ["@opentelemetry/api"] }, "sha512-jNws447lgJNf776xD/4qt61DdaPFeQ1nS0xw9rz5T0Y+IU5wddlMxuwJ//GRiZe5bhjS8CTysIX74JHCu1vFRQ=="],
 
-    "@roastery/barista": ["@roastery/barista@0.1.0", "", { "dependencies": { "@elysia/cors": "^1.4.2", "@elysia/eden": "^1.4.10", "@roastery/aroma": "^0.0.3", "@roastery/beans": "^0.1.0", "@roastery/terroir": "^0.1.0", "elysia": "^1.4.29", "elysia-healthcheck": "^1.0.0" }, "peerDependencies": { "@types/bun": "latest", "tsup": "^8.5.1", "typescript": "^5" } }, "sha512-mT2tt68dLaqgkRd9IzQQtqYQSgFqV6P3buasC5kkIuQO2vhoarEeSpJ4PK9nYvjhwPhKsDTdOrSNIssQzGAIHQ=="],
+    "@roastery/barista": ["@roastery/barista@0.1.1", "", { "dependencies": { "@elysia/cors": "^1.4.2", "@elysia/eden": "^1.4.10", "@roastery/aroma": "^0.0.3", "@roastery/beans": "^0.1.2", "@roastery/terroir": "^0.1.0", "elysia": "^1.4.29", "elysia-healthcheck": "^1.0.0" }, "peerDependencies": { "@types/bun": "latest", "tsup": "^8.5.1", "typescript": "^5" } }, "sha512-UpHPSsxdBaVtJGm00r7gVEdfdg1sU4Io313PoJUo7E8fV2ljOXezkQt9lgm3jcO62ufxCtJsnhYuU7HbnRld2Q=="],
 
     "@roastery/beans": ["@roastery/beans@0.1.2", "", { "dependencies": { "@roastery/terroir": "^0.1.0", "slugify": "^1.6.6" }, "peerDependencies": { "@types/bun": "latest", "tsup": "^8.5.1", "typescript": "^5.9.3" } }, "sha512-7Nivxek4naCP4P60lwKHNbVe+WSUqeDaWssCtooJvReWDo/eqRcaG8MVe6pguhjzh0rR2qiFE5IcECLXxJ+oVQ=="],
 
@@ -540,8 +540,6 @@
     "yargs-parser": ["yargs-parser@21.1.1", "", {}, "sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw=="],
 
     "zod": ["zod@4.3.6", "", {}, "sha512-rftlrkhHZOcjDwkGlnUtZZkvaPHCsDATp4pGpuOOMDaTdDDXF91wuVDJoWoPsKX/3YPQ5fHuF3STjcYyKr+Qhg=="],
-
-    "@roastery/barista/@roastery/beans": ["@roastery/beans@0.1.0", "", { "dependencies": { "@roastery/terroir": "^0.1.0", "slugify": "^1.6.6" }, "peerDependencies": { "@types/bun": "latest", "tsup": "^8.5.1", "typescript": "^5.9.3" } }, "sha512-Q3wQVZKhwsaFqyumtJRqVFTNYMGmG4curaktJd4nHKL05fBHOvs+yySLzpsbe/2CC9JKpVj44HxEvbgYlYftVw=="],
 
     "conventional-commits-parser/meow": ["meow@13.2.0", "", {}, "sha512-pxQJQzB6djGPXh08dacEloMFopsOqGVRKFPYvPOt9XDZ1HasbgDZA74CJGreSU4G3Ak7EFJGoiH2auq+yXISgA=="],
 
